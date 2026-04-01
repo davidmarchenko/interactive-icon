@@ -1,6 +1,8 @@
 # Interactive Icon
 
-AI-powered character avatar compositor. Composites character images onto portal-shaped backgrounds with SVG masking, auto-framing based on head detection, and customizable gradient or image fills.
+![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg) ![Python 3.10+](https://img.shields.io/badge/Python-3.10+-green.svg)
+
+Turn any character image into a polished avatar icon with shaped frames and gradient backgrounds. Interactive Icon automatically detects the character's head position, frames it perfectly, and composites it onto a portal-shaped background with SVG masking.
 
 ## Features
 
@@ -14,7 +16,7 @@ AI-powered character avatar compositor. Composites character images onto portal-
 
 ## Demo
 
-<!-- Add screenshots or GIFs here -->
+> Screenshots and demo videos coming soon. To see it in action, follow the [Setup](#setup) instructions below.
 
 ## Setup
 
@@ -41,8 +43,8 @@ pip install cairosvg gradio  # optional: SVG support + web UI
 |---------|---------|----------|
 | Pillow | Image processing | Yes |
 | requests | URL image fetching | Yes |
-| cairosvg | SVG shape rendering | Recommended |
-| gradio | Web UI | Optional |
+| cairosvg | CairoSVG (a library for converting SVG files to raster images) | Recommended |
+| gradio | Gradio (a Python library for building quick web UIs) | Optional |
 
 ## Usage
 
